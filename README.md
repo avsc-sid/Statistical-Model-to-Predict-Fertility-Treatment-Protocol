@@ -1,5 +1,5 @@
 <h1 align="left">Shobhansiddhardh Alapati (avsc-sid)</h1>
-<h2 align="left">Summer Project - Statistical Model to Predict Treatment Protocol<br>(using anonymized patient fertility treatment data)</h1>
+<h2 align="left">Summer Project - Statistical Model to Predict Fertility Treatment Protocol<br>(using anonymized patient fertility treatment data)</h1>
 
 ---
 
