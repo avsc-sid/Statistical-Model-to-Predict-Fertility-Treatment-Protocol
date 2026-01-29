@@ -1,0 +1,3 @@
+Patient_ID,Age,Primary_Condition,Clinical_Conditions,IUI_Cycle,IVF_Cycle,Treatment_Protocol,Medicine_Used,Pregnancy
+P00003,35,Endometriosis,Endometriosis,3,0,Clomiphene-stimulated IUI,Clomiphene citrate,Y
+P00004,34,Unexplained infertility,Unexplained infertility,0,3,Antagonist,hMG (menotropins); GnRH agonist trigger; Progesterone (IM),Y
